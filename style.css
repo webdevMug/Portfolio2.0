@@ -1,0 +1,80 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-size: 1.2rem;
+    font-family:var(--font1);
+    background:var(--gradient);
+    color:var(--text);
+
+
+    --bg:#121212;
+    --white: #1e1e1e;
+    --white:#1e1e1e;
+    --text:#fff;
+    --muted:#aaaaaa;
+
+
+    
+}
+:root{
+    /* COLORS and */
+    --gradient:linear-gradient(to right,#03883fc9, #2c2c2c);
+    --primary:#2563eb;
+    --font1:Heveltica,sans-serif,;
+    --font2:system ui,segoe ui;
+    --secondary:#f69e0b;
+    --bgColor:#f8f9fa;
+    --white:#fff;
+    --txt:#111111c4;
+    --muted:#666;
+     
+
+    /* PADDINg */
+    --btn-pad:10px;
+    --nrml-padding:1.3rem;
+    --border-radius:15px;
+    --xpadding:1.50rem;
+    --xlpadding:2.5rem;
+
+
+    /* Radius and Shadows */
+    --radius:15px;
+    --shadow:0 4px 8px rgba(0,0,0,0.08);
+    --round:50%;
+    --text-shadows:;
+
+    
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+    
+
+
+}
+.navbar a{
+    text-decoration: none;
+    color: var(--text);
+    font-size: var(--nrml-padding);
+    margin-inline:0.80rem;
+}
+.logo{
+    font-size: 1.50rem;
+}
+
+
+}
+
+
+
+
+
+
+
